@@ -43,6 +43,7 @@ jobs:
 
       - name: Build APK with Buildozer
         run: |
+           ls -la
           buildozer android debug
 
       - name: Upload APK
